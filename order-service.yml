@@ -2,3 +2,4 @@ order:
   message: Hi Welcome
   max-quantity: 10
   discount-percentage: 20
+  abc: 23
